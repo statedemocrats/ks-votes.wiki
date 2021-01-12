@@ -8,6 +8,8 @@ Welcome to the ks-votes wiki!
 
 ### Sedgwick
 
+[Shapefile](https://www.sedgwickcounty.org/GisImages/datalayers/Shapefiles/election%20precincts.zip) available from [county GIS site](https://www.sedgwickcounty.org/gis/data-layers/?altTemplate=gisdatalayer&id=22). 
+
 ### Shawnee
 
 [Interactive map](https://gis.snco.us/ElectionViewer/). No download available. [Contact county GIS](https://www.snco.us/ap/mapping.asp).
