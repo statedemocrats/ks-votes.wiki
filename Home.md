@@ -10,6 +10,8 @@ Welcome to the ks-votes wiki!
 
 ### Shawnee
 
+[Interactive map](https://gis.snco.us/ElectionViewer/). No download available.
+
 ### Wyandotte
 
 [https://www.wycokck.org/GSS/GeoPortal.aspx](http://maps.wycokck.org/gisdata/shp/ward_prec_py.zip)
